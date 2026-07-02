@@ -1,77 +1,891 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Karuppasami Kasivisvanathan | Software Developer</title>
 
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
-
-    <style>
-        .myclass2 {
-            color: blue;
-            background-color: black;
-            text-align: center;
-            border-radius: 20px;
-        }
-    </style>
 </head>
+
 <body>
 
+    <!--================ LOADER ================-->
 
-    <input type="color" name="" id="">
+    <div id="loader">
 
-    <input type="file" name="" id="">
+        <div class="loader-circle"></div>
 
-    <input type="password" name="" id="">
+        <h2>Loading Portfolio...</h2>
 
-
-
-    <button>click me</button>
-    <a href="https://www.amazon.in/" target="_blank">amazon</a>
-    <a href="#hello5">hello5</a>
-
-    <button> <a href="https://www.google.com/">click me</a>
-        </button>
-
-
-    <div class="myclass2">
-        <h1>hello1</h1>
-        <p>A paragraph (from Ancient Greek παράγραφος (parágraphos) 'to write beside') is a self-contained unit of discourse in writing dealing with a particular point or idea. Though not required by the orthographic convention</p>
     </div>
 
-    <div class="myclass2">
-        <h1>hello2</h1>
-        <p>A paragraph (from Ancient Greek παράγραφος (parágraphos) 'to write beside') is a self-contained unit of discourse in writing dealing with a particular point or idea. Though not required by the orthographic convention</p>
-    </div>
+    <!--================ SCROLL PROGRESS ================-->
 
-    <div class="myclass">
-        <h1>hello3</h1>
-        <p>A paragraph (from Ancient Greek παράγραφος (parágraphos) 'to write beside') is a self-contained unit of discourse in writing dealing with a particular point or idea. Though not required by the orthographic convention</p>
-    </div>
+    <div id="progress-bar"></div>
 
-    <div id="hello4">
-        <h1>hello4</h1>
-        <p>A paragraph (from Ancient Greek παράγραφος (parágraphos) 'to write beside') is a self-contained unit of discourse in writing dealing with a particular point or idea. Though not required by the orthographic convention</p>
-    </div>
+    <!--================ BACK TO TOP ================-->
 
-    <div id="hello5"
-        <h1>hello5</h1>
-        <p>A paragraph (from Ancient Greek παράγραφος (parágraphos) 'to write beside') is a self-contained unit of discourse in writing dealing with a particular point or idea. Though not required by the orthographic convention</p>
-    </div>
+    <button id="topBtn">
 
-    <div class="myclass" id="hello6" style="color: red; background-color: lightgray;">
-        <h1>hello6</h1>
-        <p>A paragraph (from Ancient Greek παράγραφος (parágraphos) 'to write beside') is a self-contained unit of discourse in writing dealing with a particular point or idea. Though not required by the orthographic convention</p>
-    </div>
+        <i class="fas fa-arrow-up"></i>
 
+    </button>
 
+    <!--================ HEADER ================-->
 
+    <header>
 
-<h1 style="color: red; background-color: lightgray;">Hello, World!</h1>
+        <nav class="navbar">
 
+            <div class="logo">
 
+                <span>K</span>Portfolio
 
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#skills">Skills</a></li>
+
+                <li><a href="#services">Services</a></li>
+
+                <li><a href="#projects">Projects</a></li>
+
+                <li><a href="#experience">Experience</a></li>
+
+                <li><a href="#achievements">Achievements</a></li>
+
+                <li><a href="#testimonials">Testimonials</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <div class="menu-btn">
+
+                <i class="fas fa-bars"></i>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!--================ HERO SECTION ================-->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h3>Hello, I'm</h3>
+
+            <h1>Karuppasami <span>Kasivisvanathan</span></h1>
+
+            <h2>
+
+                <span id="typing"></span>
+
+            </h2>
+
+            <p>
+
+                Passionate Software Developer with strong interest in creating
+                modern web applications, solving coding challenges,
+                and continuously learning new technologies.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn primary-btn">
+
+                    View Projects
+
+                </a>
+
+                <a href="#contact" class="btn secondary-btn">
+
+                    Hire Me
+
+                </a>
+
+            </div>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fab fa-github"></i></a>
+
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+
+                <a href="#"><i class="fab fa-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div class="image-box">
+
+                <img src="images/profile.jpg" alt="Profile">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--================ ABOUT ================-->
+
+    <section id="about" class="section">
+
+        <div class="section-title">
+
+            <h2>About Me</h2>
+
+            <span>Who I Am</span>
+
+        </div>
+
+        <div class="about-container">
+
+            <div class="about-image">
+
+                <img src="images/profile.jpg" alt="About">
+
+            </div>
+
+            <div class="about-content">
+
+                <h3>
+
+                    Software Developer
+
+                </h3>
+
+                <p>
+
+                    I am a Computer Science graduate passionate about software
+                    development and modern web technologies.
+
+                    I enjoy creating responsive websites,
+                    solving programming problems,
+                    and learning new technologies.
+
+                    I am seeking opportunities where I can contribute
+                    to a professional software development team
+                    while continuously improving my technical skills.
+
+                </p>
+
+                <div class="about-info">
+
+                    <div>
+
+                        <strong>Name :</strong>
+
+                        <span>Karuppasami Kasivisvanathan</span>
+
+                    </div>
+
+                    <div>
+
+                        <strong>Email :</strong>
+
+                        <span>viswas1629@gmail.com</span>
+
+                    </div>
+
+                    <div>
+
+                        <strong>Phone :</strong>
+
+                        <span>+91 6381793062</span>
+
+                    </div>
+
+                    <div>
+
+                        <strong>Location :</strong>
+
+                        <span>Tamil Nadu, India</span>
+
+                    </div>
+
+                    <div>
+
+                        <strong>Education :</strong>
+
+                        <span>B.Sc Computer Science</span>
+
+                    </div>
+
+                    <div>
+
+                        <strong>College :</strong>
+
+                        <span>J.P College of Arts and Science (Autonomous)</span>
+
+                    </div>
+
+                </div>
+
+                <a href="#" class="btn primary-btn">
+
+                    Download Resume
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--================ SKILLS ================-->
+
+    <section id="skills" class="section">
+
+        <div class="section-title">
+
+            <h2>My Skills</h2>
+
+            <span>Technical Skills</span>
+
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+
+                <i class="fab fa-html5"></i>
+
+                <h3>HTML5</h3>
+
+                <div class="skill-bar">
+
+                    <span data-width="95%"></span>
+
+                </div>
+
+            </div>
+
+            <div class="skill-card">
+
+                <i class="fab fa-css3-alt"></i>
+
+                <h3>CSS3</h3>
+
+                <div class="skill-bar">
+
+                    <span data-width="90%"></span>
+
+                </div>
+
+            </div>
+
+            <div class="skill-card">
+
+                <i class="fab fa-js-square"></i>
+
+                <h3>JavaScript</h3>
+
+                <div class="skill-bar">
+
+                    <span data-width="85%"></span>
+
+                </div>
+
+            </div>
+
+            <div class="skill-card">
+
+                <i class="fab fa-python"></i>
+
+                <h3>Python</h3>
+
+                <div class="skill-bar">
+
+                    <span data-width="75%"></span>
+
+                </div>
+
+            </div>
+
+            <div class="skill-card">
+
+                <i class="fas fa-code"></i>
+
+                <h3>C++</h3>
+
+                <div class="skill-bar">
+
+                    <span data-width="70%"></span>
+
+                </div>
+
+            </div>
+
+            <div class="skill-card">
+
+                <i class="fab fa-git-alt"></i>
+
+                <h3>Git</h3>
+
+                <div class="skill-bar">
+
+                    <span data-width="80%"></span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!--================ SERVICES ================-->
+
+    <section id="services" class="section">
+
+        <div class="section-title">
+
+            <h2>Services</h2>
+
+            <span>What I Do</span>
+
+        </div>
+
+        <div class="services-container">
+
+            <div class="service-card">
+
+                <i class="fas fa-laptop-code"></i>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Developing responsive and interactive websites using modern
+                    HTML, CSS and JavaScript technologies.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <i class="fas fa-mobile-screen-button"></i>
+
+                <h3>Responsive Design</h3>
+
+                <p>
+                    Creating websites that provide an excellent user experience
+                    across desktops, tablets and mobile devices.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <i class="fas fa-code"></i>
+
+                <h3>Frontend Development</h3>
+
+                <p>
+                    Building attractive user interfaces with clean code and
+                    smooth animations.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <i class="fas fa-rocket"></i>
+
+                <h3>Landing Pages</h3>
+
+                <p>
+                    Designing modern landing pages focused on performance,
+                    responsiveness and conversion.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <i class="fas fa-palette"></i>
+
+                <h3>Website Redesign</h3>
+
+                <p>
+                    Improving outdated websites with premium UI,
+                    better accessibility and modern layouts.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <i class="fas fa-lightbulb"></i>
+
+                <h3>Creative Solutions</h3>
+
+                <p>
+                    Delivering innovative solutions for real-world web
+                    development challenges.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--================ PROJECTS ================-->
+
+    <section id="projects" class="section">
+
+        <div class="section-title">
+
+            <h2>Projects</h2>
+
+            <span>Recent Work</span>
+
+        </div>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+
+                <img src="images/project1.jpg" alt="Project">
+
+                <div class="project-content">
+
+                    <h3>Ice Cream Website</h3>
+
+                    <p>
+                        Responsive ice cream shop website featuring
+                        hamburger navigation, smooth animations,
+                        attractive UI and mobile-first design.
+                    </p>
+
+                    <a href="#" class="btn small-btn">
+
+                        View Project
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <img src="images/project2.jpg" alt="Project">
+
+                <div class="project-content">
+
+                    <h3>Personal Portfolio</h3>
+
+                    <p>
+                        Personal portfolio website with premium design,
+                        typing animation,
+                        smooth scrolling and responsive layout.
+                    </p>
+
+                    <a href="#" class="btn small-btn">
+
+                        View Project
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <img src="images/project3.jpg" alt="Project">
+
+                <div class="project-content">
+
+                    <h3>Student Management System</h3>
+
+                    <p>
+                        CRUD application built using HTML, CSS and JavaScript
+                        for managing student information efficiently.
+                    </p>
+
+                    <a href="#" class="btn small-btn">
+
+                        View Project
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--================ EXPERIENCE ================-->
+
+    <section id="experience" class="section">
+
+        <div class="section-title">
+
+            <h2>Experience</h2>
+
+            <span>Career</span>
+
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <div class="timeline-content">
+
+                    <h3>Software Developer (Fresher)</h3>
+
+                    <span>2026 - Present</span>
+
+                    <p>
+
+                        Seeking internship and full-time opportunities
+                        to contribute to software development projects
+                        while continuously improving programming skills.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--================ ACHIEVEMENTS ================-->
+
+    <section id="achievements" class="section">
+
+        <div class="section-title">
+
+            <h2>Achievements</h2>
+
+            <span>Highlights</span>
+
+        </div>
+
+        <div class="counter-container">
+
+            <div class="counter-card">
+
+                <h2 class="counter" data-target="10">0</h2>
+
+                <p>Projects Completed</p>
+
+            </div>
+
+            <div class="counter-card">
+
+                <h2 class="counter" data-target="100">0</h2>
+
+                <p>Coding Hours</p>
+
+            </div>
+
+            <div class="counter-card">
+
+                <h2 class="counter" data-target="5">0</h2>
+
+                <p>Technologies</p>
+
+            </div>
+
+            <div class="counter-card">
+
+                <h2>100%</h2>
+
+                <p>Dedication</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--================ TESTIMONIALS ================-->
+
+    <section id="testimonials" class="section">
+
+        <div class="section-title">
+
+            <h2>Testimonials</h2>
+
+            <span>What People Say</span>
+
+        </div>
+
+        <div class="testimonial-container">
+
+            <div class="testimonial-card">
+
+                <i class="fas fa-quote-left"></i>
+
+                <p>
+
+                    Karuppasami consistently delivers clean and responsive
+                    websites. His dedication and willingness to learn
+                    make him an excellent developer.
+
+                </p>
+
+                <h4>- Senior Developer</h4>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <i class="fas fa-quote-left"></i>
+
+                <p>
+
+                    Excellent communication skills and strong problem-solving
+                    ability. He always completes tasks on time.
+
+                </p>
+
+                <h4>- Team Lead</h4>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <i class="fas fa-quote-left"></i>
+
+                <p>
+
+                    Creative thinking, professional attitude and attention to
+                    detail make him a valuable team member.
+
+                </p>
+
+                <h4>- Project Mentor</h4>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!--================ CONTACT =================-->
+
+    <section id="contact" class="section">
+
+        <div class="section-title">
+
+            <h2>Contact Me</h2>
+
+            <span>Get In Touch</span>
+
+        </div>
+
+        <div class="contact-container">
+
+            <!-- Contact Info -->
+
+            <div class="contact-info">
+
+                <div class="contact-box">
+
+                    <i class="fas fa-user"></i>
+
+                    <div>
+
+                        <h3>Name</h3>
+
+                        <p>Karuppasami Kasivisvanathan</p>
+
+                    </div>
+
+                </div>
+
+                <div class="contact-box">
+
+                    <i class="fas fa-phone"></i>
+
+                    <div>
+
+                        <h3>Phone</h3>
+
+                        <p>+91 6381793062</p>
+
+                    </div>
+
+                </div>
+
+                <div class="contact-box">
+
+                    <i class="fas fa-envelope"></i>
+
+                    <div>
+
+                        <h3>Email</h3>
+
+                        <p>viswas1629@gmail.com</p>
+
+                    </div>
+
+                </div>
+
+                <div class="contact-box">
+
+                    <i class="fas fa-location-dot"></i>
+
+                    <div>
+
+                        <h3>Location</h3>
+
+                        <p>Tamil Nadu, India</p>
+
+                    </div>
+
+                </div>
+
+                <div class="contact-social">
+
+                    <a href="#"><i class="fab fa-github"></i></a>
+
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+
+                </div>
+
+            </div>
+
+            <!-- Contact Form -->
+
+            <div class="contact-form">
+
+                <form>
+
+                    <input type="text"
+                           placeholder="Your Name"
+                           required>
+
+                    <input type="email"
+                           placeholder="Your Email"
+                           required>
+
+                    <input type="text"
+                           placeholder="Subject"
+                           required>
+
+                    <textarea
+                        rows="7"
+                        placeholder="Write your message..."
+                        required></textarea>
+
+                    <button class="btn primary-btn">
+
+                        Send Message
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--================ FOOTER =================-->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-logo">
+
+                <h2>Karuppasami Kasivisvanathan</h2>
+
+                <p>
+
+                    Passionate Software Developer |
+                    Web Developer |
+                    Problem Solver
+
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="#home">Home</a>
+
+                <a href="#about">About</a>
+
+                <a href="#skills">Skills</a>
+
+                <a href="#projects">Projects</a>
+
+                <a href="#contact">Contact</a>
+
+            </div>
+
+            <div class="footer-social">
+
+                <a href="#"><i class="fab fa-github"></i></a>
+
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+
+                <a href="#"><i class="fab fa-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+
+                © 2026 Karuppasami Kasivisvanathan.
+                All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!--================ JAVASCRIPT =================-->
+
+    <script src="script.js"></script>
 
 </body>
-</html>     
+
+</html>
